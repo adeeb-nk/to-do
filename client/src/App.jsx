@@ -120,7 +120,7 @@ const App = () => {
     <div className="todo-page" id="todoPage">
       <div className="todo-container" id="todoContainer">
         <h1 className="todo-heading" id="todoHeading">
-          My To-Do List
+          To-Do
         </h1>
 
         <form className="todo-input-group" id="todoInputGroup" onSubmit={addData}>
